@@ -1,0 +1,8 @@
+# Pasta apenas para armazenamento de fotos de perfil enviadas pelos doadores.
+# Impede que qualquer script (PHP ou outro) seja executado aqui,
+# mesmo que alguém consiga burlar a validação de extensão/MIME no upload.
+php_flag engine off
+
+<FilesMatch "\.(php|phtml|php\d|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
